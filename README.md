@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Pokemon Explorer 2025
 
 A modern, responsive Pokémon explorer application built with React, Vite, and Tailwind CSS. Browse through a collection of Pokémon, search for your favorites, and view detailed statistics in a beautiful card interface.
@@ -72,3 +73,7 @@ Follow these steps to get the project running locally on your machine.
 ## License
 
 This project is open source and available under the [MIT License](LICENSE).
+=======
+# Pok-mon-Explorer-App
+This app fetches live data from the PokéAPI and displays beautifully designed Pokémon cards with their full details such as name, types, height, weight, and speed. It also includes a smooth search functionality that filters Pokémon in real time.
+>>>>>>> dd5790d3f573dbf81157a64d3381e3780ab8412a
