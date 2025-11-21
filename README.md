@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Pokemon Explorer 2025
 
 A modern, responsive Pokémon explorer application built with React, Vite, and Tailwind CSS. Browse through a collection of Pokémon, search for your favorites, and view detailed statistics in a beautiful card interface.
@@ -40,7 +39,8 @@ Follow these steps to get the project running locally on your machine.
 1.  **Clone the repository** (or download the source code):
     ```bash
     git clone  https://github.com/umarazlan/Pok-mon-Explorer-App
-    cd Pokemon
+    cd Pok-mon-Explorer-App
+
     ```
 
 2.  **Install dependencies**:
